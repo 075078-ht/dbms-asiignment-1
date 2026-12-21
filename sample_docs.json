@@ -1,0 +1,34 @@
+{
+  "customers": [
+    {
+      "_id": "CUST-101",
+      "name": "Rohan Verma",
+      "city": "Gurugram",
+      "membershipTier": "one_plus"
+    }
+  ],
+  "restaurants": [
+    {
+      "_id": "REST-201",
+      "name": "Tandoor & Dough Kitchen",
+      "zone": "NCR-South",
+      "cuisineTags": ["North Indian", "Pizza"],
+      "rating": 4.4
+    }
+  ],
+  "orders": [
+    {
+      "_id": "ORD-9001",
+      "customerId": "CUST-101",
+      "restaurantId": "REST-201",
+      "status": "delivered",
+      "orderedAt": { "$date": "2026-12-18T14:20:00Z" },
+      "items": [
+        { "sku": "SKU-PIZ-01", "name": "Farmhouse Pizza", "qty": 1, "unitPriceInr": 420 },
+        { "sku": "SKU-PNR-04", "name": "Paneer Makhani Bowl", "qty": 1, "unitPriceInr": 260 }
+      ],
+      "pricing": { "subtotalInr": 680, "deliveryFeeInr": 35, "discountInr": 50, "totalInr": 665 },
+      "delivery": { "city": "Gurugram", "etaMinutes": 32, "isSynthetic": true }
+    }
+  ]
+}
